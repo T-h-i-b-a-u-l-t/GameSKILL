@@ -1,4 +1,6 @@
 # GameSKILL · V0.14
+
+[English website](https://t-h-i-b-a-u-l-t.github.io/GameSKILL/) · [Site français](https://t-h-i-b-a-u-l-t.github.io/GameSKILL/#fr) · [AI.md](AI.md) · [JSON](statistiques.json)
 **Un fichier Markdown pour organiser un projet avec une IA, de la première idée au test de régression.**
 
 Comment éviter de réexpliquer les décisions à chaque discussion ? GameSKILL propose de garder une trace courte des choix, de répartir les responsabilités et de définir comment vérifier le résultat. Conçu pour le jeu vidéo, il s’adapte aussi aux projets logiciels.

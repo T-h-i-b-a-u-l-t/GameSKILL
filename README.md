@@ -1,4 +1,4 @@
-# GameSKILL · V0.14
+# GameSKILL · V0.15
 
 [English website](https://t-h-i-b-a-u-l-t.github.io/GameSKILL/) · [Site français](https://t-h-i-b-a-u-l-t.github.io/GameSKILL/#fr) · [AI.md](AI.md) · [JSON](statistiques.json)
 **Un fichier Markdown pour organiser un projet avec une IA, de la première idée au test de régression.**
@@ -6,7 +6,7 @@
 Comment éviter de réexpliquer les décisions à chaque discussion ? GameSKILL propose de garder une trace courte des choix, de répartir les responsabilités et de définir comment vérifier le résultat. Conçu pour le jeu vidéo, il s’adapte aussi aux projets logiciels.
 
 ## Essayer sur une petite tâche
-1. Ouvrez [GameSKILL-V0.14.md](GameSKILL-V0.14.md), téléchargez le fichier brut et joignez-le à une discussion avec votre assistant.
+1. Ouvrez [GameSKILL-V0.15.md](GameSKILL-V0.15.md), téléchargez le fichier brut et joignez-le à une discussion avec votre assistant.
 2. Choisissez le démarrage guidé (15 minutes maximum) ou copiez cette demande pour passer le questionnaire.
    
    > Lis GameSKILL en mode Barebone (testing). Je développe une API de réservation. Garde uniquement les rôles utiles. Propose un premier test pour empêcher une double réservation, précise les hypothèses et attends ma validation avant de modifier le code.

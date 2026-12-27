@@ -1,5 +1,5 @@
 {
-  "version": "0.14",
+  "version": "0.15",
   "language": "fr",
   "profiles": [
     "Direction",
@@ -40,6 +40,10 @@
     {
       "version": "0.14",
       "size": 210225
+    },
+    {
+      "version": "0.15",
+      "size": 225646
     }
   ],
   "activity": {

@@ -1,6 +1,6 @@
-# GameSKILL · V0.14 · Thibault
+# GameSKILL · V0.15 · Thibault
 
-[Guide FR](GameSKILL-V0.14.md) · [JSON](statistiques.json) · [MIT](LICENSE)
+[Guide FR](GameSKILL-V0.15.md) · [JSON](statistiques.json) · [MIT](LICENSE)
 
 Use the French guide only when requested. Reply in the user's language. Choose guided setup or Barebone (testing). Identify the goal, constraints and acceptance test before editing. Ask before running optional embedded tools. Never invent results.
 

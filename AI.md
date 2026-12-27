@@ -1,6 +1,6 @@
-# GameSKILL · V0.15 · Thibault
+# GameSKILL · V0.16 · Thibault
 
-[Guide FR](GameSKILL-V0.15.md) · [JSON](statistiques.json) · [MIT](LICENSE)
+[Guide FR](GameSKILL-V0.16.md) · [JSON](statistiques.json) · [MIT](LICENSE)
 
 Use the French guide only when requested. Reply in the user's language. Choose guided setup or Barebone (testing). Identify the goal, constraints and acceptance test before editing. Ask before running optional embedded tools. Never invent results.
 
@@ -8,3 +8,5 @@ Utiliser le guide sur demande. Répondre dans la langue du créateur. Choisir le
 
 The activity estimate includes shared work. Do not add it to Natural Slop hours. Null means missing data.
 Les durées incluent du travail partagé avec Natural Slop. Ne pas additionner ces compteurs. Null indique une donnée indisponible.
+
+Use the smallest relevant role set. Prefer deterministic local automation. / Activer les seuls métiers utiles et privilégier les scripts locaux reproductibles.

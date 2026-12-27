@@ -1,10 +1,15 @@
 {
-  "version": "0.15",
+  "version": "0.16",
   "language": "fr",
   "profiles": [
     "Direction",
     "Documentation",
     "UI-UX",
+    "Architecture",
+    "ArtTechnique",
+    "VFX",
+    "Playtest",
+    "Artiste3D",
     "Assets",
     "Audio",
     "Gameplay",
@@ -44,6 +49,10 @@
     {
       "version": "0.15",
       "size": 225646
+    },
+    {
+      "version": "0.16",
+      "size": 251180
     }
   ],
   "activity": {
@@ -115,5 +124,15 @@
         "prompts": 26
       }
     ]
-  }
+  },
+  "specializations": [
+    "Localisation",
+    "Accessibilité",
+    "Animation 3D",
+    "Acoustique et spatialisation",
+    "Design système",
+    "Concept art",
+    "Build et livraison",
+    "Sécurité multijoueur"
+  ]
 }

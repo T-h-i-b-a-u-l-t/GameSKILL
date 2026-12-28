@@ -1,14 +1,16 @@
-# GameSKILL · V0.19
+# GameSKILL · V0.20
+
+Relectures en contexte neuf, paquet de preuves ciblé, calcul local adapté au matériel et publication automatisée avec vérification du site.
 
 [English website](https://t-h-i-b-a-u-l-t.github.io/GameSKILL/) · [Site français](https://t-h-i-b-a-u-l-t.github.io/GameSKILL/#fr) · [AI.md](AI.md) · [JSON](statistiques.json)
 **Un fichier Markdown pour organiser un projet avec une IA, de la première idée au test de régression.**
 
 Passez de l’idée au test jouable. Un seul assistant mobilise 20 compétences et 8 spécialisations, retrouve les règles utiles et vérifie le résultat. Son autocritique tient en une ligne.
 
-[Release v0.19](https://github.com/T-h-i-b-a-u-l-t/GameSKILL/releases/tag/v0.19) · [Téléchargement direct](https://raw.githubusercontent.com/T-h-i-b-a-u-l-t/GameSKILL/v0.19/GameSKILL-V0.19.md)
+[Release v0.20](https://github.com/T-h-i-b-a-u-l-t/GameSKILL/releases/tag/v0.20) · [Téléchargement direct](https://raw.githubusercontent.com/T-h-i-b-a-u-l-t/GameSKILL/v0.20/GameSKILL-V0.20.md)
 
 ## Essayer sur une petite tâche
-1. Ouvrez [GameSKILL-V0.19.md](GameSKILL-V0.19.md), téléchargez le fichier brut et joignez-le à une discussion avec votre assistant.
+1. Ouvrez [GameSKILL-V0.20.md](GameSKILL-V0.20.md), téléchargez le fichier brut et joignez-le à une discussion avec votre assistant.
 2. Choisissez le démarrage guidé (15 minutes maximum) ou copiez cette demande pour passer le questionnaire.
    
    > Lis GameSKILL en mode Barebone (testing). Je développe une API de réservation. Garde uniquement les rôles utiles. Propose un premier test pour empêcher une double réservation, précise les hypothèses et attends ma validation avant de modifier le code.

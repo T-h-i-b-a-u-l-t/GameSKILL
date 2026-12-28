@@ -1,16 +1,18 @@
-# GameSKILL · V0.20
+# GameSKILL · V0.20-r1
 
-Relectures en contexte neuf, paquet de preuves ciblé, calcul local adapté au matériel et publication automatisée avec vérification du site.
+Tous les cinq jalons, l’assistant revient sur les difficultés rencontrées et propose une amélioration. Entre deux bilans, il privilégie les tests ciblés et le calcul local.
 
 [English website](https://t-h-i-b-a-u-l-t.github.io/GameSKILL/) · [Site français](https://t-h-i-b-a-u-l-t.github.io/GameSKILL/#fr) · [AI.md](AI.md) · [JSON](statistiques.json)
 **Un fichier Markdown pour organiser un projet avec une IA, de la première idée au test de régression.**
 
-Passez de l’idée au test jouable. Un seul assistant mobilise 20 compétences et 8 spécialisations, retrouve les règles utiles et vérifie le résultat. Son autocritique tient en une ligne.
+Vous reprenez votre jeu après une pause. Votre IA retrouve les décisions utiles, repère ce qui dépend du code à modifier et propose un test pour vérifier le résultat. Essayez GameSKILL sur un seul bug : un fichier Markdown suffit pour commencer, sans installer les outils facultatifs.
 
-[Release v0.20](https://github.com/T-h-i-b-a-u-l-t/GameSKILL/releases/tag/v0.20) · [Téléchargement direct](https://raw.githubusercontent.com/T-h-i-b-a-u-l-t/GameSKILL/v0.20/GameSKILL-V0.20.md)
+[Release v0.20-r1](https://github.com/T-h-i-b-a-u-l-t/GameSKILL/releases/tag/v0.20-r1) · [Téléchargement direct](https://raw.githubusercontent.com/T-h-i-b-a-u-l-t/GameSKILL/v0.20-r1/GameSKILL-V0.20-r1.md)
+
+Pour les exemples en ligne de commande du guide, renommez le fichier téléchargé en `GameSKILL-V0.20.md`.
 
 ## Essayer sur une petite tâche
-1. Ouvrez [GameSKILL-V0.20.md](GameSKILL-V0.20.md), téléchargez le fichier brut et joignez-le à une discussion avec votre assistant.
+1. Ouvrez [GameSKILL-V0.20-r1.md](GameSKILL-V0.20-r1.md), téléchargez le fichier brut et joignez-le à une discussion avec votre assistant.
 2. Choisissez le démarrage guidé (15 minutes maximum) ou copiez cette demande pour passer le questionnaire.
    
    > Lis GameSKILL en mode Barebone (testing). Je développe une API de réservation. Garde uniquement les rôles utiles. Propose un premier test pour empêcher une double réservation, précise les hypothèses et attends ma validation avant de modifier le code.
@@ -30,7 +32,7 @@ L’assistant examine la qualité, le coût et la solidité de sa décision. Il 
 
 ## Ce que vous pouvez adapter
 - Trois modes, Essential, Standard par défaut et Advanced. Une seule instance suffit aux tâches courantes. Les revues indépendantes restent obligatoires selon le risque.
-- Recherche locale par sujet, dépendances, cache vérifié, reprise de projet et suivi privé par dizaines. Les outils ne donnent aucun accès automatique à votre compte.
+- Recherche locale par sujet, dépendances, cache vérifié, reprise de projet et bilan privé tous les cinq jalons. Les outils ne donnent aucun accès automatique à votre compte.
 - Quatre niveaux de contrôle et une alerte préalable si une opération risque de dépasser 5 % du forfait sur 5 h ou 7 jours. Cette estimation dépend des données disponibles.
 - Sélection des profils métier, relecture indépendante et reprise des résultats insuffisants.
 - Index et lecture ciblée pour limiter les répétitions. Conservation des décisions antérieures.
